@@ -64,4 +64,5 @@ O projeto usa cores verdes por padrão, mas você pode personalizar facilmente e
 
 ---
 
-Desenvolvido com ❤️ para tornar os sorteios de amigo invisível mais divertidos!
+Desenvolvido com ❤️ para tornar os sorteios do amigo secreto mais divertidos!
+
